@@ -6,6 +6,8 @@ import { AgentService } from "./app/modules/Agent/agent.service";
 import config from "./config";
 import { jwtHelpers } from "./helpers/jwtHelpers";
 import prisma from "./shared/prisma";
+import 'dotenv/config';
+
 
 const port = 5000;
 
