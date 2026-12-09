@@ -9,3 +9,7 @@ temp_interactive_push.bat
 config.bat
 branch_structure.json
 /.env
+
+# Keep local environment overrides untracked
+/.env.local
+/.env.production
